@@ -15,7 +15,7 @@ summary::-webkit-details-marker{display:none}
 .more{position:relative}.more summary::after{content:" ▾"}
 .more div{position:absolute;right:0;top:100%;background:var(--beige);padding:8px 0;min-width:200px}
 .more div a{display:block;padding:10px 20px;text-decoration:none}
-.linebtn{background:#000;color:#fff;text-decoration:none;padding:11px 28px;line-height:1;margin-left:20px}
+.linebtn{margin-left:20px;display:block}.linebtn img,.lineicon img,.spline img{display:block;height:36px;width:auto}
 .sp{display:none}
 .w{width:min(100% - 40px,860px);margin:0 auto}
 .narrow{max-width:730px}
@@ -92,7 +92,7 @@ form:invalid button{background:#8c8b89}
  .sp summary span{position:relative}.sp summary span::before{position:absolute;top:-6px}.sp summary span::after{position:absolute;top:6px}
  .sp nav{position:fixed;left:0;right:0;top:75px;bottom:0;background:var(--beige);padding:20px;overflow:auto}
  .sp nav a{display:block;padding:20px;font-size:20px;text-decoration:none}
- .sp nav .spline{background:#000;color:#fff;text-align:center;font-size:16px;margin-top:20px}
+ .sp nav .spline{display:inline-block;margin:20px 0 0 20px;padding:0}
 }
 @media (max-width:699px){
  .two,.songs,.cards,.fields{grid-template-columns:1fr}
@@ -108,3 +108,4 @@ form:invalid button{background:#8c8b89}
  .teacher{display:grid;grid-template-columns:565fr 490fr;gap:105px;align-items:start}
 }
 @media (min-width:700px) and (max-width:1199px){.hero h1{font-size:64px}}
+.lineicon{display:inline-block}
